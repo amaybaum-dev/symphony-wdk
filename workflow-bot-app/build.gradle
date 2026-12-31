@@ -50,7 +50,7 @@ dependencies {
     implementation 'org.camunda.spin:camunda-spin-core'
     implementation 'org.camunda.spin:camunda-spin-dataformat-json-jackson'
 
-    implementation 'org.codehaus.groovy:groovy-all:3.0.10'
+    implementation 'org.codehaus.groovy:groovy-all:3.0.25'
 
     implementation 'com.fasterxml.jackson.dataformat:jackson-dataformat-yaml'
     implementation 'com.github.java-json-tools:json-schema-validator:2.2.14'
